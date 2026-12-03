@@ -4072,7 +4072,7 @@ msgid "China IPv6 list update URL"
 msgstr "国内 IPv6 地址库更新地址"
 
 msgid "China IPv6 Data"
-msgstr "国内 IPv6 地址库"
+msgstr "【国内 IPv6】地址库"
 
 msgid "Naive HTTP/3 (QUIC)"
 msgstr "Naive HTTP/3（QUIC）"
