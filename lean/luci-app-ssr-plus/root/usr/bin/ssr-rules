@@ -8,7 +8,8 @@
 #
 
 . $IPKG_INSTROOT/etc/init.d/shadowsocksr
-. $IPKG_INSTROOT/usr/share/shadowsocksr/ipv6.sh
+. $IPKG_INSTROOT/usr/share/shadowsocksr/ipv6_ipt.sh
+. $IPKG_INSTROOT/usr/share/shadowsocksr/ipv6-nft.sh
 . $IPKG_INSTROOT/lib/functions/network.sh
 
 # Detect firewall version and set appropriate tools
@@ -23,7 +24,6 @@ detect_firewall() {
 			USE_NFT=0
 			IPT="iptables -t nat"        # alias of iptables TCP
 			ipt="iptables -t mangle"     # alias of iptables UDP
-			echolog "ssr-rules: Using iptables"
 			;;
 		*)
 			echolog "ERROR: No supported firewall backend"
@@ -31,10 +31,15 @@ detect_firewall() {
 			;;
 	esac
 	FWI=$(uci get firewall.shadowsocksr.path 2>/dev/null)  # firewall include file
+
+	IPV6_IPTABLES=0
+	if [ "$USE_NFT" = "0" ] && [ "$HAS_IPT6" = "1" ]; then
+		IPV6_IPTABLES=1
+	fi
 }
 
 # Initialize firewall detection
-detect_firewall
+detect_firewall || exit 1
 
 # 【核心修复】：为解决接口绑定在 LAN 区时运行时状态缺失而设计的标准反查与兜底函数
 get_real_ifname() {
@@ -387,6 +392,8 @@ flush_nftables() {
 }
 
 flush_iptables_legacy() {
+	ipv6_rules_cleanup
+	ipv6_policy_cleanup
 	flush_iptables() {
 		local table=$1
 		local ipt="iptables -t $table"
@@ -1980,6 +1987,8 @@ gen_include_iptables() {
 		$(extract_rules filter)
 		EOT
 	EOF
+
+	ipv6_gen_include || return 1
 }
 
 # Check nftables rules status
@@ -2409,6 +2418,8 @@ fi
 
 if [ "$USE_NFT" = "1" ]; then
 	echolog "ssr-rules: Using nftables"
+else
+	echolog "ssr-rules: Using iptables"
 fi
 
 if [ "$STOP_AUTO_UPDATE" = "1" ]; then
