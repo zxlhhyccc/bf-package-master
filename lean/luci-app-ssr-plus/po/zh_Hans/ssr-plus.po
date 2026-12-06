@@ -2956,6 +2956,8 @@ msgid ""
 "zxlhhyccc/helloworld releases and installs the matching IPK or APK package "
 "for this system."
 msgstr ""
+"在线更新会从 zxlhhyccc/helloworld 发布页下载最新 luci-app-ssr-plus，并根据"
+"当前系统安装匹配的 IPK 或 APK 包。"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:10
 msgid ""
@@ -3719,14 +3721,6 @@ msgstr "UDP 最大并发连接数"
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1922
 msgid "xudpProxyUDP443"
 msgstr "对被代理的 UDP/443 流量处理方式"
-
-#~ msgid ""
-#~ "The online upgrade downloads the latest luci-app-ssr-plus package from "
-#~ "fw876/helloworld releases and installs the matching IPK or APK package "
-#~ "for this system."
-#~ msgstr ""
-#~ "在线更新会从 zxlhhyccc/helloworld 发布页下载最新 luci-app-ssr-plus，并根据"
-#~ "当前系统安装匹配的 IPK 或 APK 包。"
 
 #~ msgid "CHECK AND UPDATE"
 #~ msgstr "检查并更新"
