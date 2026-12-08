@@ -12,7 +12,7 @@ PKG_MAINTAINER:=Tianling Shen <cnsztl@immortalwrt.org>
 
 include $(INCLUDE_DIR)/package.mk
 
-GEOIP_VER:=202611190019
+GEOIP_VER:=202612030025
 GEOIP_FILE:=geoip.dat.$(GEOIP_VER)
 define Download/geoip
 #  URL:=https://github.com/v2fly/geoip/releases/download/$(GEOIP_VER)/
@@ -22,10 +22,10 @@ define Download/geoip
   URL:=https://github.com/Loyalsoldier/geoip/releases/download/$(GEOIP_VER)/
   URL_FILE:=geoip-only-cn-private.dat
   FILE:=$(GEOIP_FILE)
-  HASH:=aba677bb5e47cec5fdfae6c23709917ad6aeea21aa1ea992977efcf6a701ee63
+  HASH:=c4f471822b8d3e94f9bcbaa48fea555850c032d0374592dbfa54b9af83a19489
 endef
 
-GEOSITE_VER:=202612022205
+GEOSITE_VER:=202612072204
 #GEOSITE_FILE:=dlc.dat.$(GEOSITE_VER)
 GEOSITE_FILE:=geosite.dat.$(GEOSITE_VER)
 define Download/geosite
@@ -35,7 +35,7 @@ define Download/geosite
 #  URL_FILE:=dlc.dat
   URL_FILE:=geosite.dat
   FILE:=$(GEOSITE_FILE)
-  HASH:=5f7d7a179ada8f17ffb77f9189665a8a54aad39d46ec5e9fafd75b62a3e0c680
+  HASH:=a663d9d784d01d49cf4fdd1bde073fa84f4fb831696fe098c04eda88ef886784
 endef
 
 GEOSITE_IRAN_VER:=202610230802
