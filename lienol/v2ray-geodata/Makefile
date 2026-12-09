@@ -25,7 +25,7 @@ define Download/geoip
   HASH:=c4f471822b8d3e94f9bcbaa48fea555850c032d0374592dbfa54b9af83a19489
 endef
 
-GEOSITE_VER:=202612072204
+GEOSITE_VER:=202612082203
 #GEOSITE_FILE:=dlc.dat.$(GEOSITE_VER)
 GEOSITE_FILE:=geosite.dat.$(GEOSITE_VER)
 define Download/geosite
@@ -35,7 +35,7 @@ define Download/geosite
 #  URL_FILE:=dlc.dat
   URL_FILE:=geosite.dat
   FILE:=$(GEOSITE_FILE)
-  HASH:=a663d9d784d01d49cf4fdd1bde073fa84f4fb831696fe098c04eda88ef886784
+  HASH:=7f441a0edfc9cf126049973176781ca34ca545658dc7b937d6663bbb155e11e9
 endef
 
 GEOSITE_IRAN_VER:=202610230802
