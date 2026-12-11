@@ -30,7 +30,7 @@ define Package/vsftpd/Default
   CATEGORY:=Network
   TITLE:=Fast and secure FTP server
   URL:=https://security.appspot.com/vsftpd.html
-  DEPENDS+=+USE_GLIBC:libcrypt-compat
+  DEPENDS:=+libuci +USE_GLIBC:libcrypt-compat
 endef
 
 
