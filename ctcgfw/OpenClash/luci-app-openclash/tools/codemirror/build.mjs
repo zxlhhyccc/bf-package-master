@@ -1,14 +1,16 @@
 // Build the three CodeMirror bundles: node build.mjs (or npm run build)
 //
-// The @codemirror/view viewport margin is a compile-time constant upstream (still hardcoded in
-// 6.44.2, with no facet to configure it). It is rewritten here to read view.__ocMargin so
-// entry.js can widen the rendered range per editor during a scroll gesture: re-rendering the
-// virtualized range mid-scroll makes Chromium paint one frame with the previous rows visible (the
-// scrollbar drag flash).
-//
-// getViewport lives on ViewState, which only holds the state and no back reference to its editor,
-// so ViewState is handed the editor on construction. Without it a per-editor margin cannot be
-// read there and the expression silently degrades to the default.
+// @codemirror/view hardcodes five behaviours that entry.js needs to override, with no facet for
+// any of them. replaceOnce throws when an anchor disappears, so a version bump fails the build
+// instead of silently dropping a fix.
+//  - viewport margin (constant 1000) reads view.__ocMargin: the range is sized per editor, because
+//    swapping it mid-scroll paints one frame with the previous rows visible
+//  - ViewState gets its editor at construction: getViewport lives there, holds no back reference,
+//    and without one the margin expression silently degrades to 1000
+//  - readSelectionRange: reading the DOM selection flushes whole-page layout on every scroll frame
+//  - measure: every scroll frame re-measures the rendered rows; a throttled measure keeps drags
+//    smooth while the rows still move with the native scroll
+//  - onScrollChanged: defers synchronous view.measure() to requestMeasure() while dragging
 import { build } from 'esbuild'
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
@@ -25,6 +27,13 @@ const VS_NEW_ANCHOR = 'new ViewState(config.state || EditorState.create(config))
 const VS_NEW_PATCHED = 'new ViewState(config.state || EditorState.create(config), this)'
 const VS_RESET_ANCHOR = 'new ViewState(newState)'
 const VS_RESET_PATCHED = 'new ViewState(newState, this)'
+const MEASURE_ANCHOR = '    measure(flush = true) {\n        if (this.destroyed)\n            return;'
+const MEASURE_PATCHED = '    measure(flush = true) {\n        if (this.destroyed) return;\n        if (this.__ocFreeze && (this.__ocThrottle = (this.__ocThrottle || 0) + 1) % 3) { this.measureScheduled = -1; return; }'
+
+const SEL_ANCHOR = '    readSelectionRange() {\n        let { view } = this;'
+const SEL_PATCHED = '    readSelectionRange() {\n        let { view } = this;\n        if (view.__ocDragging) return false;'
+const SCROLL_ANCHOR = '    onScrollChanged(e) {\n        this.view.inputState.runHandlers("scroll", e);\n        if (this.intersecting)\n            this.view.measure();'
+const SCROLL_PATCHED = '    onScrollChanged(e) {\n        this.view.inputState.runHandlers("scroll", e);\n        if (this.intersecting) {\n            if (this.view.__ocFreeze) this.view.requestMeasure();\n            else this.view.measure();\n        }'
 
 function replaceOnce(src, anchor, patched, what) {
     const at = src.indexOf(anchor)
@@ -43,6 +52,9 @@ const patchViewportMargin = {
             src = replaceOnce(src, VS_CTOR_ANCHOR, VS_CTOR_PATCHED, 'ViewState constructor')
             src = replaceOnce(src, VS_NEW_ANCHOR, VS_NEW_PATCHED, 'ViewState construction')
             src = replaceOnce(src, VS_RESET_ANCHOR, VS_RESET_PATCHED, 'ViewState reset')
+            src = replaceOnce(src, SEL_ANCHOR, SEL_PATCHED, 'readSelectionRange')
+            src = replaceOnce(src, MEASURE_ANCHOR, MEASURE_PATCHED, 'EditorView.measure')
+            src = replaceOnce(src, SCROLL_ANCHOR, SCROLL_PATCHED, 'onScrollChanged')
             return { contents: src, loader: 'js' }
         })
     },
