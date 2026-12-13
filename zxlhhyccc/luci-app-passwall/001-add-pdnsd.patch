@@ -258,9 +258,9 @@
  msgid "Notify the DNS server when the DNS query is notified, the location of the client (cannot be a private IP address)."
  msgstr "用于 DNS 查询时通知 DNS 服务器，客户端所在的地理位置（不能是私有 IP 地址）。"
  
-@@ -277,6 +280,12 @@ msgstr "关闭（不使用）"
- msgid "Proxy Mode"
- msgstr "代理模式"
+@@ -280,6 +283,12 @@ msgstr "关闭（不使用）"
+ msgid "Rule lists such as Direct, Proxy and Block are enabled by default in preset modes."
+ msgstr "预设模式下，直连、代理、屏蔽等规则列表默认启用。"
  
 +msgid "TCP Proxy Mode"
 +msgstr "TCP 代理模式"
