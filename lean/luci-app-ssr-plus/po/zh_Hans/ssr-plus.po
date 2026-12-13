@@ -20,8 +20,8 @@ msgid ""
 "0 or empty: use the default value of 1024. Positive integer: set explicitly "
 "(recommended: 1024-8192)."
 msgstr ""
-"设置为 0 或留空：使用默认值 1024。设置为正整数：使用指定值 "
-"（推荐范围：1024–8192）。"
+"设置为 0 或留空：使用默认值 1024。设置为正整数：使用指定值 （推荐范围：1024–"
+"8192）。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:118
 msgid "1 Thread"
@@ -135,7 +135,7 @@ msgstr ""
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1992
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:273
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:300
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:624
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:634
 msgid "<ul><li>"
 msgstr ""
 
@@ -157,8 +157,8 @@ msgid "Actions"
 msgstr "操作"
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:1339
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:349
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:357
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:421
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:429
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:256
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:351
 msgid "Add"
@@ -193,8 +193,8 @@ msgstr "【广告屏蔽】数据库"
 msgid "AliYun Public DNS (223.5.5.5)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:684
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:796
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:694
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:806
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:187
 msgid "Alias"
 msgstr "别名"
@@ -203,7 +203,7 @@ msgstr "别名"
 msgid "Alias(optional)"
 msgstr "别名（可选）"
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:157
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:233
 msgid "All"
 msgstr "全部"
 
@@ -235,7 +235,7 @@ msgstr "除列表外主机皆允许"
 msgid "Allow listed only"
 msgstr "仅允许列表内主机"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:536
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:546
 msgid "Allow subscribe Insecure nodes By default"
 msgstr "订阅节点允许不验证 TLS 证书"
 
@@ -280,12 +280,12 @@ msgstr "Apple 域名更新 URL"
 msgid "Apple domains optimization"
 msgstr "Apple 域名解析优化"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:856
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:862
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:815
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:99
 msgid "Apply"
 msgstr "应用"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:476
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:486
 msgid "Appointment Mode"
 msgstr "定时模式"
 
@@ -301,7 +301,7 @@ msgstr "确定要删除此面板吗？"
 msgid "Are you sure you want to restore the client to default settings?"
 msgstr "是否真的要恢复客户端默认配置？"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:873
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:828
 msgid "Auto Switch"
 msgstr "自动切换"
 
@@ -309,11 +309,11 @@ msgstr "自动切换"
 msgid "Auto Threads"
 msgstr "自动（CPU 线程数）"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:471
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:481
 msgid "Auto Update"
 msgstr "自动更新"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:473
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:483
 msgid "Auto Update Server subscription, GFW list and CHN route"
 msgstr "自动更新服务器订阅、GFW 列表和中国大陆 IP 段"
 
@@ -522,7 +522,7 @@ msgstr "清空所有自定义客户端代理规则，并恢复为空白状态吗
 msgid "Clear logs"
 msgstr "清空日志"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:633
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:643
 msgid "Click here to manage"
 msgstr "点击此处前往管理"
 
@@ -617,11 +617,11 @@ msgid ""
 "Controls the policy used when performing DNS queries for ECH configuration."
 msgstr "控制使用 DNS 查询 ECH 配置时的策略。"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:648
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:658
 msgid "Convert Address"
 msgstr "转换订阅模板API服务器"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:643
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:653
 msgid ""
 "Convert subscriptions to Clash/Mihomo YAML with a subscription template URL."
 msgstr "使用订阅转换模板 URL 将订阅转换为 Clash/Mihomo YAML。"
@@ -788,8 +788,8 @@ msgid ""
 "Default: 0. Valid range: 0-32767. 0 or empty means UDP traffic shares the "
 "TCP Mux path; a positive value sets a dedicated XUDP concurrency limit."
 msgstr ""
-"默认值：0。有效范围：0–32767。设置为 0 或省略时，UDP 流量与 TCP 共用 Mux 通道；"
-"<br />设置为正数时，则为 XUDP 单独设置并发连接数限制。"
+"默认值：0。有效范围：0–32767。设置为 0 或省略时，UDP 流量与 TCP 共用 Mux 通"
+"道；<br />设置为正数时，则为 XUDP 单独设置并发连接数限制。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1905
 msgid ""
@@ -850,13 +850,13 @@ msgstr "延迟（ms）"
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:735
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:751
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:767
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:319
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:391
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:196
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:328
 msgid "Delete"
 msgstr "删除"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:569
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:579
 msgid "Delete All Subscribe Servers"
 msgstr "删除所有订阅节点"
 
@@ -900,7 +900,7 @@ msgstr "关闭 SNI 服务器名称指示"
 msgid "Disable TCP No_delay"
 msgstr "禁用 TCP 无延迟"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:617
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:627
 msgid "Disabled means use Xray or ShadowSocks-Rust core."
 msgstr "禁用则使用 Xray 或 ShadowSocks-Rust 核心。"
 
@@ -960,8 +960,8 @@ msgstr "ECH 查询策略"
 msgid "Early Data Header Name"
 msgstr "前置数据标头"
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:311
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:317
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:383
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:389
 msgid "Edit"
 msgstr "编辑"
 
@@ -975,7 +975,7 @@ msgstr "编辑服务器配置"
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:402
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server-config.lua:54
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server.lua:101
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:676
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:686
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:1355
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:184
 msgid "Enable"
@@ -998,15 +998,15 @@ msgstr "启用自动切换"
 msgid "Enable ECH(optional)"
 msgstr "启用 ECH (可选)"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:619
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:629
 msgid "Enable Fake-IP Mode"
 msgstr "开启 Fake-IP 模式"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:626
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:636
 msgid "Enable Fake-IP mode for better performance."
 msgstr "开启 Fake-IP 模式以获取更佳的解析性能。"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:625
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:635
 msgid "Enable Fake-IP mode; disable to use redir-host mode."
 msgstr "启用 Fake-IP 模式；禁用则使用 redir-host 模式。"
 
@@ -1018,7 +1018,7 @@ msgstr "启用懒狗模式"
 msgid "Enable ML-DSA-65(optional)"
 msgstr "启用 ML-DSA-65 (可选)"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:614
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:624
 msgid "Enable Mihomo core"
 msgstr "启用 Mihomo 核心"
 
@@ -1117,35 +1117,35 @@ msgstr "输入自定义端口"
 msgid "Error"
 msgstr "错误"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:483
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:493
 msgid "Every Day"
 msgstr "每天"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:488
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:498
 msgid "Every Friday"
 msgstr "每周五"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:484
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:494
 msgid "Every Monday"
 msgstr "每周一"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:489
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:499
 msgid "Every Saturday"
 msgstr "每周六"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:490
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:500
 msgid "Every Sunday"
 msgstr "每周日"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:487
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:497
 msgid "Every Thursday"
 msgstr "每周四"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:485
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:495
 msgid "Every Tuesday"
 msgstr "每周二"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:486
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:496
 msgid "Every Wednesday"
 msgstr "每周三"
 
@@ -1224,7 +1224,7 @@ msgstr "手动获取"
 msgid "File Not Exist"
 msgstr "文件不存在"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:526
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:536
 msgid "Filter Words splited by /"
 msgstr "命中关键字的节点将被丢弃。多个关键字用 / 分隔"
 
@@ -1352,7 +1352,7 @@ msgstr "SOCKS5 代理服务端（全局）"
 msgid "Global Setting"
 msgstr "全局设置"
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:76
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:152
 msgid "Go to relevant configuration page"
 msgstr "前往相关配置页面"
 
@@ -1501,7 +1501,7 @@ msgid ""
 "IPv6 proxy requires nftables (fw4+nft) or ip6tables (fw3+ip6tables+ipset)."
 msgstr "IPv6 代理需要 nftables (fw4+nft) 或 ip6tables (fw3+ip6tables+ipset)。"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:627
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:637
 msgid ""
 "If disabled, Redir-Host mode will be used which returns real IP addresses."
 msgstr "若禁用，将使用返回真实 IP 地址的 Redir-Host 模式。"
@@ -1585,7 +1585,7 @@ msgstr "接口"
 msgid "Interface control"
 msgstr "接口控制"
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:352
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:424
 msgid "Invalid"
 msgstr "无效的"
 
@@ -1766,7 +1766,7 @@ msgstr "本地地址"
 msgid "Log"
 msgstr "日志"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:477
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:487
 msgid "Loop Mode"
 msgstr "循环模式"
 
@@ -1802,7 +1802,7 @@ msgstr "最大传输单元"
 msgid "Main Server"
 msgstr "主服务器"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:674
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:684
 msgid ""
 "Manage multiple subscribe URLs, including Clash subscriptions. Only enabled "
 "entries are included when updating all subscriptions."
@@ -1949,7 +1949,7 @@ msgstr ""
 msgid "New Reno"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:149
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:225
 msgid "Next"
 msgstr "下一页"
 
@@ -2010,7 +2010,7 @@ msgstr "没有找到任何订阅项"
 msgid "No switchable proxy groups found."
 msgstr "未找到可切换的代理组。"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:698
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:708
 msgid ""
 "Node order can be dragged with the mouse and takes effect immediately. The "
 "automatic switch order of server nodes is consistent with the node order in "
@@ -2027,8 +2027,7 @@ msgstr "噪声"
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1444
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1456
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1466
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:793
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:798
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:96
 msgid "None"
 msgstr ""
 
@@ -2204,7 +2203,7 @@ msgstr "在此处粘贴分享链接"
 msgid "Peer public key"
 msgstr "节点公钥"
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:154
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:230
 msgid "Per page"
 msgstr "每页"
 
@@ -2217,7 +2216,7 @@ msgstr "执行重置"
 msgid "Permit Without Stream"
 msgstr "允许无数据流"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:841
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:811
 msgid "Ping Latency"
 msgstr "Ping 延迟"
 
@@ -2261,7 +2260,7 @@ msgstr "预共享密钥"
 msgid "Prefer module built-in DNS"
 msgstr "优先使用模块内置 DNS"
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:139
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:215
 msgid "Prev"
 msgstr "上一页"
 
@@ -2385,9 +2384,9 @@ msgstr ""
 msgid "Realm URL"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:860
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:474
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_panel_button.htm:17
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:99
 msgid "Reapply"
 msgstr "重新应用"
 
@@ -2420,11 +2419,11 @@ msgstr "更新成功！"
 msgid "Refresh..."
 msgstr "正在更新，请稍候..."
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:495
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:505
 msgid "Regular update (Hour)"
 msgstr "定时更新（小时）"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:503
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:513
 msgid "Regular update (Min)"
 msgstr "定时更新（分钟）"
 
@@ -2560,16 +2559,16 @@ msgstr "服务端"
 msgid "Save"
 msgstr "保存"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:557
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:567
 msgid "Save Subscribe Settings"
 msgstr "保存订阅设置"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:532
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:542
 msgid "Save Words splited by /"
 msgstr ""
 "命中关键字的节点将被保留。多个关键字用 / 分隔。此项为空则不启用保留匹配"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:559
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:569
 msgid "Save current subscribe settings"
 msgstr "保存当前订阅设置"
 
@@ -2599,7 +2598,7 @@ msgstr "自签证书"
 msgid "Server Address"
 msgstr "服务器地址"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:571
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:581
 msgid "Server Count"
 msgstr "服务器节点数量"
 
@@ -2710,7 +2709,7 @@ msgstr "ShadowsocksR"
 msgid "Short ID"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:134
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:210
 msgid "Showing %d-%d of %d nodes"
 msgstr "当前显示第 %d-%d 个节点，共 %d 个"
 
@@ -2737,7 +2736,7 @@ msgstr ""
 msgid "Snell Version"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:801
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:807
 msgid "Socket Connected"
 msgstr "连接测试"
 
@@ -2808,19 +2807,19 @@ msgstr "状态"
 msgid "Stop Detection"
 msgstr "停止探测"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:517
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:527
 msgid "Subscribe Advanced Settings"
 msgstr "订阅高级设置"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:642
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:652
 msgid "Subscribe Convert Online"
 msgstr "在线订阅转换"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:543
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:553
 msgid "Subscribe Default Auto-Switch"
 msgstr "订阅新节点自动切换设置"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:523
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:533
 msgid "Subscribe Filter Words"
 msgstr "订阅节点关键字过滤"
 
@@ -2828,16 +2827,16 @@ msgstr "订阅节点关键字过滤"
 msgid "Subscribe Log"
 msgstr "订阅日志"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:530
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:540
 msgid "Subscribe Save Words"
 msgstr "订阅节点关键字保留检查"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:656
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:666
 msgid "Subscribe Template URL"
 msgstr "订阅转换模板 URL"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:667
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:691
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:677
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:701
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:189
 msgid "Subscribe URL"
 msgstr "订阅 URL (支持SS/SSR/V2/TROJAN/HY2/TUIC/CLASH等)"
@@ -2846,11 +2845,11 @@ msgstr "订阅 URL (支持SS/SSR/V2/TROJAN/HY2/TUIC/CLASH等)"
 msgid "Subscribe failed, refreshing page..."
 msgstr "订阅失败，正在刷新页面..."
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:545
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:555
 msgid "Subscribe new add server default Auto-Switch on"
 msgstr "订阅加入的新节点默认开启自动切换"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:538
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:548
 msgid "Subscribe nodes allows insecure connection as TLS client (insecure)"
 msgstr "订阅节点强制开启 不验证TLS客户端证书 (insecure)"
 
@@ -3064,17 +3063,17 @@ msgid ""
 "This panel is available only when the current Clash total node is active."
 msgstr "该面板仅在当前 Clash 总节点已启用时可用。"
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:331
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:403
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:156
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:344
 msgid "This section contains no values yet"
 msgstr "该部分目前无任何内容。"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:550
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:560
 msgid "Through proxy update"
 msgstr "通过代理更新"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:552
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:562
 msgid "Through proxy update list, Not Recommended"
 msgstr "通过路由器自身代理更新订阅"
 
@@ -3086,7 +3085,7 @@ msgstr "超时"
 msgid "Timeout for establishing a connection to server(second)"
 msgstr "连接超时时间（单位：秒）"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:628
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:638
 msgid "Tips: Fake-IP Filter and Fallback Lists:"
 msgstr "提示：Fake-IP 过滤与 Fallback 规则列表："
 
@@ -3127,7 +3126,7 @@ msgid "Try Count"
 msgstr "重试次数"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:406
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:790
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:805
 msgid "Type"
 msgstr "类型"
 
@@ -3165,7 +3164,7 @@ msgstr "UDP/TCP 上游"
 msgid "UL Restore"
 msgstr "上传恢复"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:589
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:599
 msgid "URL Test Address"
 msgstr "URL 测试地址"
 
@@ -3218,7 +3217,7 @@ msgstr "解压失败"
 msgid "Update"
 msgstr "更新"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:562
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:572
 msgid "Update All Subscribe Servers"
 msgstr "更新所有订阅节点"
 
@@ -3226,11 +3225,11 @@ msgstr "更新所有订阅节点"
 msgid "Update Failed"
 msgstr "更新失败"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:511
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:521
 msgid "Update Interval(min)"
 msgstr "更新间隔（分钟）"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:475
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:485
 msgid "Update Mode"
 msgstr "更新模式"
 
@@ -3244,7 +3243,7 @@ msgstr "更新成功"
 msgid "Update Version"
 msgstr "更新版本"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:482
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:492
 msgid "Update cycle (Day/Week)"
 msgstr "更新周期（天/周）"
 
@@ -3301,11 +3300,11 @@ msgstr "上行链路容量（默认：Mbps）"
 msgid "Upload"
 msgstr "上传"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:610
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:620
 msgid "Upload Custom YAML File"
 msgstr "上传自定义 YAML 文件"
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:612
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:622
 msgid ""
 "Upload a custom Clash/Mihomo YAML file. The file will be preprocessed and "
 "saved as a local Clash node."
@@ -3357,7 +3356,7 @@ msgid "User cancelled."
 msgstr "用户已取消。"
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1548
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:600
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:610
 msgid "User-Agent"
 msgstr "用户代理(User-Agent)"
 

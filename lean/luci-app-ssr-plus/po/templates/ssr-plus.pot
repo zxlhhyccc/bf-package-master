@@ -129,7 +129,7 @@ msgstr ""
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1992
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:273
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client.lua:300
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:624
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:634
 msgid "<ul><li>"
 msgstr ""
 
@@ -151,8 +151,8 @@ msgid "Actions"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:1339
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:349
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:357
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:421
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:429
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:256
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:351
 msgid "Add"
@@ -187,8 +187,8 @@ msgstr ""
 msgid "AliYun Public DNS (223.5.5.5)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:684
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:796
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:694
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:806
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:187
 msgid "Alias"
 msgstr ""
@@ -197,7 +197,7 @@ msgstr ""
 msgid "Alias(optional)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:157
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:233
 msgid "All"
 msgstr ""
 
@@ -229,7 +229,7 @@ msgstr ""
 msgid "Allow listed only"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:536
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:546
 msgid "Allow subscribe Insecure nodes By default"
 msgstr ""
 
@@ -274,12 +274,12 @@ msgstr ""
 msgid "Apple domains optimization"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:856
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:862
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:815
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:99
 msgid "Apply"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:476
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:486
 msgid "Appointment Mode"
 msgstr ""
 
@@ -295,7 +295,7 @@ msgstr ""
 msgid "Are you sure you want to restore the client to default settings?"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:873
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:828
 msgid "Auto Switch"
 msgstr ""
 
@@ -303,11 +303,11 @@ msgstr ""
 msgid "Auto Threads"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:471
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:481
 msgid "Auto Update"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:473
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:483
 msgid "Auto Update Server subscription, GFW list and CHN route"
 msgstr ""
 
@@ -516,7 +516,7 @@ msgstr ""
 msgid "Clear logs"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:633
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:643
 msgid "Click here to manage"
 msgstr ""
 
@@ -611,11 +611,11 @@ msgid ""
 "Controls the policy used when performing DNS queries for ECH configuration."
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:648
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:658
 msgid "Convert Address"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:643
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:653
 msgid ""
 "Convert subscriptions to Clash/Mihomo YAML with a subscription template URL."
 msgstr ""
@@ -837,13 +837,13 @@ msgstr ""
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:735
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:751
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/component.htm:767
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:319
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:391
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:196
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:328
 msgid "Delete"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:569
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:579
 msgid "Delete All Subscribe Servers"
 msgstr ""
 
@@ -887,7 +887,7 @@ msgstr ""
 msgid "Disable TCP No_delay"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:617
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:627
 msgid "Disabled means use Xray or ShadowSocks-Rust core."
 msgstr ""
 
@@ -947,8 +947,8 @@ msgstr ""
 msgid "Early Data Header Name"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:311
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:317
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:383
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:389
 msgid "Edit"
 msgstr ""
 
@@ -962,7 +962,7 @@ msgstr ""
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:402
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server-config.lua:54
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/server.lua:101
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:676
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:686
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:1355
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:184
 msgid "Enable"
@@ -985,15 +985,15 @@ msgstr ""
 msgid "Enable ECH(optional)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:619
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:629
 msgid "Enable Fake-IP Mode"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:626
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:636
 msgid "Enable Fake-IP mode for better performance."
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:625
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:635
 msgid "Enable Fake-IP mode; disable to use redir-host mode."
 msgstr ""
 
@@ -1005,7 +1005,7 @@ msgstr ""
 msgid "Enable ML-DSA-65(optional)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:614
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:624
 msgid "Enable Mihomo core"
 msgstr ""
 
@@ -1104,35 +1104,35 @@ msgstr ""
 msgid "Error"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:483
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:493
 msgid "Every Day"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:488
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:498
 msgid "Every Friday"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:484
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:494
 msgid "Every Monday"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:489
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:499
 msgid "Every Saturday"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:490
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:500
 msgid "Every Sunday"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:487
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:497
 msgid "Every Thursday"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:485
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:495
 msgid "Every Tuesday"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:486
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:496
 msgid "Every Wednesday"
 msgstr ""
 
@@ -1211,7 +1211,7 @@ msgstr ""
 msgid "File Not Exist"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:526
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:536
 msgid "Filter Words splited by /"
 msgstr ""
 
@@ -1339,7 +1339,7 @@ msgstr ""
 msgid "Global Setting"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:76
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:152
 msgid "Go to relevant configuration page"
 msgstr ""
 
@@ -1487,7 +1487,7 @@ msgid ""
 "IPv6 proxy requires nftables (fw4+nft) or ip6tables (fw3+ip6tables+ipset)."
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:627
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:637
 msgid ""
 "If disabled, Redir-Host mode will be used which returns real IP addresses."
 msgstr ""
@@ -1570,7 +1570,7 @@ msgstr ""
 msgid "Interface control"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:352
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:424
 msgid "Invalid"
 msgstr ""
 
@@ -1751,7 +1751,7 @@ msgstr ""
 msgid "Log"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:477
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:487
 msgid "Loop Mode"
 msgstr ""
 
@@ -1787,7 +1787,7 @@ msgstr ""
 msgid "Main Server"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:674
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:684
 msgid ""
 "Manage multiple subscribe URLs, including Clash subscriptions. Only enabled "
 "entries are included when updating all subscriptions."
@@ -1930,7 +1930,7 @@ msgstr ""
 msgid "New Reno"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:149
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:225
 msgid "Next"
 msgstr ""
 
@@ -1991,7 +1991,7 @@ msgstr ""
 msgid "No switchable proxy groups found."
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:698
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:708
 msgid ""
 "Node order can be dragged with the mouse and takes effect immediately. The "
 "automatic switch order of server nodes is consistent with the node order in "
@@ -2007,8 +2007,7 @@ msgstr ""
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1444
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1456
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1466
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:793
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:798
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:96
 msgid "None"
 msgstr ""
 
@@ -2181,7 +2180,7 @@ msgstr ""
 msgid "Peer public key"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:154
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:230
 msgid "Per page"
 msgstr ""
 
@@ -2194,7 +2193,7 @@ msgstr ""
 msgid "Permit Without Stream"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:841
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:811
 msgid "Ping Latency"
 msgstr ""
 
@@ -2238,7 +2237,7 @@ msgstr ""
 msgid "Prefer module built-in DNS"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:139
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:215
 msgid "Prev"
 msgstr ""
 
@@ -2360,9 +2359,9 @@ msgstr ""
 msgid "Realm URL"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:860
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_main_panel.htm:474
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/clash_panel_button.htm:17
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:99
 msgid "Reapply"
 msgstr ""
 
@@ -2395,11 +2394,11 @@ msgstr ""
 msgid "Refresh..."
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:495
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:505
 msgid "Regular update (Hour)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:503
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:513
 msgid "Regular update (Min)"
 msgstr ""
 
@@ -2535,15 +2534,15 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:557
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:567
 msgid "Save Subscribe Settings"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:532
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:542
 msgid "Save Words splited by /"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:559
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:569
 msgid "Save current subscribe settings"
 msgstr ""
 
@@ -2573,7 +2572,7 @@ msgstr ""
 msgid "Server Address"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:571
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:581
 msgid "Server Count"
 msgstr ""
 
@@ -2684,7 +2683,7 @@ msgstr ""
 msgid "Short ID"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:134
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:210
 msgid "Showing %d-%d of %d nodes"
 msgstr ""
 
@@ -2711,7 +2710,7 @@ msgstr ""
 msgid "Snell Version"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:801
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:807
 msgid "Socket Connected"
 msgstr ""
 
@@ -2782,19 +2781,19 @@ msgstr ""
 msgid "Stop Detection"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:517
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:527
 msgid "Subscribe Advanced Settings"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:642
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:652
 msgid "Subscribe Convert Online"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:543
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:553
 msgid "Subscribe Default Auto-Switch"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:523
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:533
 msgid "Subscribe Filter Words"
 msgstr ""
 
@@ -2802,16 +2801,16 @@ msgstr ""
 msgid "Subscribe Log"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:530
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:540
 msgid "Subscribe Save Words"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:656
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:666
 msgid "Subscribe Template URL"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:667
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:691
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:677
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:701
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:189
 msgid "Subscribe URL"
 msgstr ""
@@ -2820,11 +2819,11 @@ msgstr ""
 msgid "Subscribe failed, refreshing page..."
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:545
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:555
 msgid "Subscribe new add server default Auto-Switch on"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:538
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:548
 msgid "Subscribe nodes allows insecure connection as TLS client (insecure)"
 msgstr ""
 
@@ -3026,17 +3025,17 @@ msgid ""
 "This panel is available only when the current Clash total node is active."
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:331
+#: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/server_table.htm:403
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:156
 #: applications/luci-app-ssr-plus/luasrc/view/shadowsocksr/subscribe_actions_footer.htm:344
 msgid "This section contains no values yet"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:550
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:560
 msgid "Through proxy update"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:552
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:562
 msgid "Through proxy update list, Not Recommended"
 msgstr ""
 
@@ -3048,7 +3047,7 @@ msgstr ""
 msgid "Timeout for establishing a connection to server(second)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:628
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:638
 msgid "Tips: Fake-IP Filter and Fallback Lists:"
 msgstr ""
 
@@ -3089,7 +3088,7 @@ msgid "Try Count"
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/advanced.lua:406
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:790
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:805
 msgid "Type"
 msgstr ""
 
@@ -3127,7 +3126,7 @@ msgstr ""
 msgid "UL Restore"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:589
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:599
 msgid "URL Test Address"
 msgstr ""
 
@@ -3180,7 +3179,7 @@ msgstr ""
 msgid "Update"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:562
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:572
 msgid "Update All Subscribe Servers"
 msgstr ""
 
@@ -3188,11 +3187,11 @@ msgstr ""
 msgid "Update Failed"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:511
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:521
 msgid "Update Interval(min)"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:475
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:485
 msgid "Update Mode"
 msgstr ""
 
@@ -3206,7 +3205,7 @@ msgstr ""
 msgid "Update Version"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:482
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:492
 msgid "Update cycle (Day/Week)"
 msgstr ""
 
@@ -3263,11 +3262,11 @@ msgstr ""
 msgid "Upload"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:610
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:620
 msgid "Upload Custom YAML File"
 msgstr ""
 
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:612
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:622
 msgid ""
 "Upload a custom Clash/Mihomo YAML file. The file will be preprocessed and "
 "saved as a local Clash node."
@@ -3317,7 +3316,7 @@ msgid "User cancelled."
 msgstr ""
 
 #: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/client-config.lua:1548
-#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:600
+#: applications/luci-app-ssr-plus/luasrc/model/cbi/shadowsocksr/servers.lua:610
 msgid "User-Agent"
 msgstr ""
 
