@@ -1155,17 +1155,26 @@ Xray.outbounds = {
 	}
 }
 
+-- 验证整数及取值范围
+local function valid_int(v, min, max, default)
+	local n = tonumber(v)
+	if n and n >= min and n <= max and n == math.floor(n) then
+		return n
+	end
+	return default
+end
+
+-- UDP/443 策略
+local function valid_udp443(v)
+	if v == "reject" or v == "allow" or v == "skip" then
+		return v
+	end
+	return "reject"
+end
+
 if xray_version_val and xray_version_val > 261109 then
 	-- 新版：multiplex 仅对 VLESS / VMess 生效
 	if server.v2ray_protocol == "vless" or server.v2ray_protocol == "vmess" then
-		-- 验证整数及取值范围
-		local function valid_int(v, min, max, default)
-			local n = tonumber(v)
-			if n and n >= min and n <= max and n == math.floor(n) then
-				return n
-			end
-			return default
-		end
 		if server.mux == "1" then
 			outbound_settings.multiplex = {
 				maxInnerConns     = valid_int(server.concurrency, 0, 32767, 0),
@@ -1196,6 +1205,7 @@ end
 if server.v2ray_protocol == "naive" or server.v2ray_protocol == "shadowsocksr"
 	or server.v2ray_protocol == "tuic" or server.v2ray_protocol == "snell" then
 	local ob = Xray.outbounds[1]
+	local sockopt = ob.streamSettings and ob.streamSettings.sockopt
 	ob.streamSettings = { network = "raw", sockopt = ob.streamSettings.sockopt }
 	ob.mux = nil
 	if ob.settings then
