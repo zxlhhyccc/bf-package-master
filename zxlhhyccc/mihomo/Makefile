@@ -1,7 +1,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=mihomo
-PKG_VERSION:=1.19.34
+PKG_VERSION:=1.19.35
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
@@ -9,7 +9,7 @@ PKG_SOURCE_URL:=https://github.com/MetaCubeX/mihomo.git
 PKG_SOURCE_VERSION:=v$(PKG_VERSION)
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_SUBDIR:=$(PKG_NAME)-$(PKG_VERSION)
-PKG_MIRROR_HASH:=e704df1c2a62fd5bbfae955a628efda02a2590661177a99053312a6e69ebb464
+PKG_MIRROR_HASH:=bf9a766e66e21297be413bae8a5118e93ecc15dd3ee97b5939c5b33a7fbbbae7
 
 PKG_LICENSE:=GPL3.0+
 PKG_MAINTAINER:=Joseph Mory <morytyann@gmail.com>
@@ -30,11 +30,11 @@ PKG_CONFIG_DEPENDS:= \
 	CONFIG_MIHOMO_COMPRESS_UPX
 
 GO_PKG:=github.com/metacubex/mihomo
-GO_PKG_TAGS:=with_gvisor
 GO_PKG_LDFLAGS:=-s -w
 GO_PKG_LDFLAGS_X:=\
 	$(GO_PKG)/constant.Version=$(PKG_BUILD_VERSION) \
 	$(GO_PKG)/constant.BuildTime=$(PKG_BUILD_TIME)
+GO_PKG_TAGS:=with_gvisor
 GO_PKG_INSTALL_BIN_PATH:=/usr/libexec
 
 include $(INCLUDE_DIR)/package.mk

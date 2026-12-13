@@ -89,7 +89,7 @@ function update() {
 	fi
 	
 	# 获取最新 commit
-	commit="$(git ls-remote https://github.com/$repo.git HEAD | cut -f1)"
+	commit="$(git ls-remote https://github.com/$repo.git Meta | cut -f1)"
 	
 	echo "=========================================="
 	echo "✅ 更新完成！"
