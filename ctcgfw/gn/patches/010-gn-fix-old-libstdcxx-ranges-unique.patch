@@ -16,7 +16,7 @@
                        edition.value_or("2015"));
 --- a/src/gn/ninja_binary_target_writer.cc
 +++ b/src/gn/ninja_binary_target_writer.cc
-@@ -151,8 +151,13 @@ void NinjaBinaryTargetWriter::WritePriva
+@@ -152,8 +152,13 @@ void NinjaBinaryTargetWriter::WritePriva
    std::ranges::sort(deps, [](const Target* lhs, const Target* rhs) {
      return lhs->module_name() < rhs->module_name();
    });

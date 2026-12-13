@@ -50,5 +50,5 @@
 +      cflags.append('-DGN_CLANG_BEFORE_16=1')
 +
      if is_gcc(cxx):
-       cflags.append('-Wno-redundant-move')
        # https://gcc.gnu.org/bugzilla/show_bug.cgi?id=104336
+       cflags.append('-Wno-restrict')
