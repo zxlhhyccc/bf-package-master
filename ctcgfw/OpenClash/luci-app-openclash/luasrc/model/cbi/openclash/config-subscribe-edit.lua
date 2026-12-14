@@ -157,6 +157,7 @@ o:value("https://api.wcc.best/sub", translate("api.wcc.best"))
 o:value("https://sub.ltsc.qzz.io/sub", translate("sub.ltsc.qzz.io")..translate("(Support Vless By Oneself)"))
 o:value("https://api.api88.cloudns.org/sub", translate("api.api88.cloudns.org")..translate("(Support Vless By Oneself)"))
 o:value("https://api.api88.cloudns.be/sub", translate("api.api88.cloudns.be")..translate("(Support Vless By Cloudflare)"))
+o:value("https://v1.fj.kg/sub", translate("v1.fj.kg/sub"))
 o.default = "https://api.asailor.org/sub"
 o.placeholder = "https://api.asailor.org/sub"
 
