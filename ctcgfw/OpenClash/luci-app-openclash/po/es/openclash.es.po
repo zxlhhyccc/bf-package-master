@@ -1508,8 +1508,8 @@ msgstr "La descarga ha fallado..."
 msgid "Failed to get version information, please try again later..."
 msgstr "No se pudo obtener información de versión, inténtalo más tarde..."
 
-msgid "OpenClash has not been updated, stop continuing!"
-msgstr "OpenClash no ha sido actualizado; proceso detenido."
+msgid "OpenClash is already up to date; update skipped"
+msgstr "OpenClash ya está actualizado; se omite la actualización"
 
 msgid "Core Version Check Error, Please Try Again Later..."
 msgstr "Error al comprobar la versión del núcleo; inténtalo más tarde."
@@ -3753,6 +3753,36 @@ msgstr "Comando de sobrescritura no seguro, ignorado"
 msgid "Processing Overwrite Module"
 msgstr "Procesando módulo de sobrescritura"
 
+msgid "Subscription Overwrite Config Download Failed..."
+msgstr "Fallo al descargar la configuración de sobrescritura de suscripción..."
+
+msgid "Subscription Overwrite Config Parse Failed..."
+msgstr "Fallo al analizar la configuración de sobrescritura de suscripción..."
+
+msgid "No DNS Or Hosts In Subscription Overwrite Config..."
+msgstr "No hay campos DNS ni hosts en la configuración de sobrescritura de suscripción..."
+
+msgid "Subscription Overwrite Module Name Invalid..."
+msgstr "Nombre de módulo de sobrescritura de suscripción no válido..."
+
+msgid "Subscription Overwrite Module Save Failed..."
+msgstr "Fallo al guardar el módulo de sobrescritura de suscripción..."
+
+msgid "Subscription Overwrite Module Updated..."
+msgstr "Módulo de sobrescritura de suscripción actualizado..."
+
+msgid "Subscription Overwrite Module No Change, Stop Updating..."
+msgstr "Módulo de sobrescritura de suscripción sin cambios, deteniendo la actualización..."
+
+msgid "Subscription Overwrite Module Sync Failed..."
+msgstr "Fallo al sincronizar el módulo de sobrescritura de suscripción..."
+
+msgid "Start Downloading Subscription Overwrite Module"
+msgstr "Iniciando descarga del módulo de sobrescritura de suscripción"
+
+msgid "Subscription Overwrite Module"
+msgstr "Módulo de sobrescritura de suscripción"
+
 msgid "Load Overwrite Script"
 msgstr "Cargando script de sobrescritura"
 
@@ -4440,8 +4470,8 @@ msgstr "Atajos"
 msgid "How to add a config"
 msgstr "Cómo añadir una configuración"
 
-msgid "Click this area to pick a YAML file, or drop one onto it"
-msgstr "Haz clic para elegir un archivo YAML o arrástralo aquí"
+msgid "Click this area to pick a config file, or drop one onto it"
+msgstr "Haz clic para elegir un archivo de configuración o arrástralo aquí"
 
 msgid "Save the config"
 msgstr "Guarda la configuración"
@@ -4635,8 +4665,8 @@ msgstr "memoria y CPU utilizadas por el núcleo"
 msgid "which release line to follow, the default is fine"
 msgstr "qué línea de releases seguir; el valor por defecto está bien"
 
-msgid "an existing YAML file, copied in as it is"
-msgstr "un archivo YAML existente, se copia tal cual"
+msgid "an existing config file, copied in as it is"
+msgstr "un archivo de configuración existente, se copia tal cual"
 
 msgid "content written manually, or uploaded from a txt or conf file"
 msgstr "contenido escrito a mano o subido desde un archivo txt/conf"
@@ -5124,8 +5154,8 @@ msgstr "apunta la configuración a otro enlace de suscripción"
 msgid "steps through the config files and previews each one"
 msgstr "recorre las configuraciones y las previsualiza"
 
-msgid "A plain YAML file shows only its name and the last modified time"
-msgstr "Un archivo YAML simple solo muestra su nombre y la última modificación"
+msgid "A plain config file shows only its name and the last modified time"
+msgstr "Un archivo de configuración simple solo muestra su nombre y la última modificación"
 
 msgid "Empty until the first config is added"
 msgstr "Vacío hasta que se añada la primera configuración"
@@ -5427,8 +5457,8 @@ msgstr "Los archivos del núcleo se extraen en /etc/openclash/core"
 msgid "Backup files restore settings from a previous backup"
 msgstr "Los archivos de copia de seguridad restauran la configuración anterior"
 
-msgid "Advanced Subscription Options"
-msgstr "Opciones avanzadas de suscripción"
+msgid "Standard module links are downloaded and saved unchanged as overwrite modules. Subscription links are parsed as Clash configurations; their dns and hosts entries are written to a YAML overwrite module with a #!NAME header. #name sets the module name, #ua sets the download User-Agent"
+msgstr "Los enlaces de módulo estándar se descargan y guardan sin cambios como módulos de sobrescritura. Los enlaces de suscripción se analizan como configuraciones de Clash; sus entradas dns y hosts se escriben en un módulo de sobrescritura YAML con encabezado #!NAME. #name define el nombre del módulo y #ua el User-Agent de descarga"
 
 msgid "Switch and enable"
 msgstr "Cambiar y activar"
@@ -5510,6 +5540,9 @@ msgstr "Oscuro"
 
 msgid "Auto"
 msgstr "Automático"
+
+msgid "Dedicated modules are managed by the subscription; name, type and link cannot be modified"
+msgstr "Los módulos dedicados se gestionan desde la suscripción; el nombre, el tipo y el enlace no se pueden modificar"
 
 msgid "Light Mode"
 msgstr "Modo claro"
@@ -6009,5 +6042,47 @@ msgstr "Plan de equipo finalizado"
 msgid "No available routes"
 msgstr "Sin rutas disponibles"
 
+msgid "Could not confirm the selected plan. Refresh the page and check your plan"
+msgstr "No se pudo confirmar el plan seleccionado. Actualice la página y compruebe su plan"
+
+msgid "Signed in. Subscription update and node connectivity have not been confirmed"
+msgstr "Sesión iniciada. No se han confirmado la actualización de la suscripción ni la conectividad de los nodos"
+
+msgid "Configuration saved. Node connectivity has not been confirmed"
+msgstr "Configuración guardada. No se ha confirmado la conectividad de los nodos"
+
 msgid "Paused"
 msgstr "En pausa"
+
+msgid "Create Dedicated Module"
+msgstr "Crear módulo dedicado"
+
+msgid "Dedicated"
+msgstr "Dedicado"
+
+msgid "One HTTP(S) link per line, optionally with #name=<name>&ua=<User-Agent>. Standard module links are stored as-is; subscription links become a YAML module containing dns and hosts"
+msgstr "Un enlace HTTP(S) por línea, con fragmento opcional #name=<nombre>&ua=<User-Agent>. Los enlaces de módulo estándar se guardan tal cual; los de suscripción se convierten en un módulo YAML con dns y hosts"
+
+msgid "Subscription Overwrite Config Download Failed, Trying to Download Without Agent..."
+msgstr "Fallo al descargar la configuración de sobrescritura de suscripción, intentando descargar sin agente..."
+
+msgid "Subscription Overwrite Config Unavailable, Creating Blank Module..."
+msgstr "Configuración de sobrescritura de suscripción no disponible, creando módulo vacío..."
+
+msgid "Subscription Overwrite URL Invalid, Skipped..."
+msgstr "URL de sobrescritura de suscripción no válida, omitida..."
+
+msgid "Subscription Overwrite Module Content Invalid..."
+msgstr "Contenido del módulo de sobrescritura de suscripción no válido..."
+
+msgid "Invalid overwrite module content"
+msgstr "Contenido del módulo de sobrescritura no válido"
+
+msgid "Subscribe URL cannot be empty"
+msgstr "La URL de suscripción no puede estar vacía"
+
+msgid "Failed to save downloaded file"
+msgstr "Fallo al guardar el archivo descargado"
+
+msgid "Restore settings from a full backup or a backup excluding cores"
+msgstr "Restaure la configuración desde una copia de seguridad completa o una que excluya los núcleos"

@@ -1,3 +1,7 @@
+<%
+local fs = require "luci.openclash"
+local sub_ua_list = fs.sub_ua_presets()
+%>
 <div class="oc">
     <link rel="stylesheet" href="/luci-static/resources/openclash/css/oc-common.css?v=@OPENCLASH_VERSION@">
     <link rel="stylesheet" href="/luci-static/resources/openclash/css/oc-upload.css?v=@OPENCLASH_VERSION@">
@@ -36,7 +40,7 @@
                             <div class="upload-primary"><%:Click to select file or drag and drop%></div>
                             <div class="upload-secondary"><%:Support YAML file%></div>
                         </div>
-                        <input type="file" id="config-file-input" accept=".yaml,.yml" class="oc-hidden">
+                        <input type="file" id="config-file-input" class="oc-hidden">
                     </div>
 
                     <div class="form-group">
@@ -49,6 +53,14 @@
                     </div>
 
                     <div class="advanced-options-container oc-hidden" id="advanced-options-container-file">
+                        <div class="sub-convert-options" id="sub-overwrite-options-file">
+                            <div class="form-group">
+                                <label for="sub-overwrite-url-input-file"><%:Create Dedicated Module%></label>
+                                <textarea id="sub-overwrite-url-input-file" placeholder="<%:One HTTP(S) link per line, optionally with #name=<name>&ua=<User-Agent>. Standard module links are stored as-is; subscription links become a YAML module containing dns and hosts%>" class="form-textarea" rows="4"></textarea>
+                                <div class="form-error oc-hidden" id="sub-overwrite-url-error-file"></div>
+                                <div class="form-help"><%:Standard module links are downloaded and saved unchanged as overwrite modules. Subscription links are parsed as Clash configurations; their dns and hosts entries are written to a YAML overwrite module with a #!NAME header. #name sets the module name, #ua sets the download User-Agent%></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -65,9 +77,9 @@
                             <label for="subscribe-ua-input"><%:User-Agent%>:<span class="guide-tag opt"><%:Optional%></span></label>
                             <div class="form-select-wrapper">
                                 <select id="subscribe-ua-input" class="form-select">
-                                    <option value="clash-verge/v2.5.10">clash-verge/v2.5.10</option>
-                                    <option value="clash.meta/1.19.33">clash.meta/1.19.33</option>
-                                    <option value="Clash">clash</option>
+                                    <% for i, ua in ipairs(sub_ua_list) do %>
+                                    <option value="<%=pcdata(ua)%>"<% if i == 1 then %> selected<% end %>><% if ua == "auto" then %><%:Auto%><% else %><%=pcdata(ua)%><% end %></option>
+                                    <% end %>
                                     <option value="custom"><%:Custom%></option>
                                 </select>
                             </div>
@@ -332,7 +344,7 @@
                             <label class="form-checkbox">
                                 <input type="checkbox" id="advanced-options-enable">
                                 <span class="checkmark"></span>
-                                <%:Advanced Subscription Options%>
+                                <%:Advanced Options%>
                             </label>
                             <div class="oc-fold-sum" id="sum-advanced"></div>
                         </div>
@@ -390,13 +402,22 @@
                                 </div>
                                 <div class="form-error oc-hidden" id="age-key-error"></div>
                             </div>
+
+                            <div class="sub-convert-options" id="sub-overwrite-options">
+                                <div class="form-group">
+                                    <label for="sub-overwrite-url-input"><%:Create Dedicated Module%></label>
+                                    <textarea id="sub-overwrite-url-input" placeholder="<%:One HTTP(S) link per line, optionally with #name=<name>&ua=<User-Agent>. Standard module links are stored as-is; subscription links become a YAML module containing dns and hosts%>" class="form-textarea" rows="4"></textarea>
+                                    <div class="form-error oc-hidden" id="sub-overwrite-url-error"></div>
+                                    <div class="form-help"><%:Standard module links are downloaded and saved unchanged as overwrite modules. Subscription links are parsed as Clash configurations; their dns and hosts entries are written to a YAML overwrite module with a #!NAME header. #name sets the module name, #ua sets the download User-Agent%></div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="filename-input-container">
                     <label for="config-filename-input"><%:Config Name%>:<span class="guide-tag req"><%:Required%></span></label>
-                    <input type="text" id="config-filename-input" placeholder="<%:Enter config name (without extension)%>" class="form-input"/>
-                    <div class="filename-extension">.yaml</div>
+                    <input type="text" id="config-filename-input" placeholder="<%:File Name%>" class="form-input"/>
+                    <div id="config-filename-extension" class="filename-extension">.yaml</div>
                 </div>
                 <div class="form-error oc-hidden" id="config-filename-error"></div>
 
