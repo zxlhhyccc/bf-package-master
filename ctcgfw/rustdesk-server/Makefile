@@ -5,29 +5,37 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=rustdesk-server
-PKG_VERSION:=1.1.15
-PKG_RELEASE:=1
+PKG_VERSION:=1.1.16
+PKG_RELEASE:=2
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/rustdesk/rustdesk-server.git
 PKG_SOURCE_VERSION:=$(PKG_VERSION)
-PKG_MIRROR_HASH:=d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed
+PKG_MIRROR_HASH:=aa2427442ae3b78a52bd1d00203aaa2a1ffca082c48b171aa0cb81fcea363f1d
 
 PKG_MAINTAINER:=Tianling Shen <cnsztl@immortalwrt.org>
 PKG_LICENSE:=AGPL-3.0-only
 PKG_LICENSE_FILES:=LICENSE
 
-PKG_BUILD_DEPENDS:=rust/host
 PKG_BUILD_PARALLEL:=1
 
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-host-build.mk),)
+  RUST_MK_DIR:=$(INCLUDE_DIR)
+  RUST_MK_DEPENDS=RUST_PKG_DEPENDS
+else
+  RUST_MK_DIR:=$(TOPDIR)/feeds/packages/lang/rust
+  PKG_BUILD_DEPENDS+=rust/host
+  RUST_MK_DEPENDS:=$(filter-out @!USE_RUST_TOOLCHAIN,$(RUST_ARCH_DEPENDS))
+endif
+
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
+include $(RUST_MK_DIR)/rust-package.mk
 
 define Package/rustdesk-server
   SECTION:=net
   CATEGORY:=Network
   TITLE:=RustDesk Server Program
-  DEPENDS:=@(aarch64||arm||x86_64) @(!arm||TARGET_bcm53xx||HAS_FPU)
+  DEPENDS:=$$($(RUST_MK_DEPENDS)) @(aarch64||arm||x86_64) @(!arm||TARGET_bcm53xx||HAS_FPU)
   URL:=https://rustdesk.com/server
   USERID:=rustdesk-server:rustdesk-server
 endef
@@ -41,9 +49,9 @@ define Package/rustdesk-server/conffiles
 /etc/rustdesk-server
 endef
 
-define Build/Compile
-	$(call Build/Compile/Cargo,,--locked)
-endef
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  CARGO_PKG_ARGS:=--locked
+endif
 
 define Package/rustdesk-server/install
 	$(INSTALL_DIR) $(1)/usr/bin/

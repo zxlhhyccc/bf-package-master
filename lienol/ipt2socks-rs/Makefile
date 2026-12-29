@@ -18,10 +18,20 @@ PKG_CONFIG_DEPENDS:= \
 	CONFIG_IPT2SOCKS-RS_COMPRESS_UPX
 
 PKG_MAINTAINER:=Zxlhhyccc <zxlhhy@gmail.com>
-PKG_BUILD_DEPENDS:=rust/host
+
+PKG_BUILD_PARALLEL:=1
+
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  RUST_MK_DIR:=$(INCLUDE_DIR)
+  RUST_MK_DEPENDS=RUST_PKG_DEPENDS
+else
+  RUST_MK_DIR:=$(TOPDIR)/feeds/packages/lang/rust
+  PKG_BUILD_DEPENDS+=rust/host
+  RUST_MK_DEPENDS:=$(filter-out @!USE_RUST_TOOLCHAIN,$(RUST_ARCH_DEPENDS))
+endif
 
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
+include $(RUST_MK_DIR)/rust-package.mk
 
 define Package/ipt2socks-rs
   SECTION:=net
@@ -29,7 +39,7 @@ define Package/ipt2socks-rs
   SUBMENU:=Web Servers/Proxies
   TITLE:=Convert iptables/nftables to SOCKS5
   URL:=https://github.com/fokx/ipt2socks-rs.git
-  DEPENDS:=$$(RUST_ARCH_DEPENDS)
+  DEPENDS:=$$($(RUST_MK_DEPENDS))
 endef
 
 define Package/ipt2socks-rs/description

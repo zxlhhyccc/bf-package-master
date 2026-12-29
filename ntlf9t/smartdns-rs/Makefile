@@ -22,13 +22,21 @@ PKG_MAINTAINER:=Zxlhhyccc <zxlhhy@gmail.com>
 PKG_LICENSE:=GPL-3.0
 PKG_LICENSE_FILES:=LICENSE
 
-PKG_BUILD_DEPENDS:=rust/host
 PKG_BUILD_PARALLEL:=1
+
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  RUST_MK_DIR:=$(INCLUDE_DIR)
+  RUST_MK_DEPENDS=RUST_PKG_DEPENDS
+else
+  RUST_MK_DIR:=$(TOPDIR)/feeds/packages/lang/rust
+  PKG_BUILD_DEPENDS+=rust/host
+  RUST_MK_DEPENDS:=$(filter-out @!USE_RUST_TOOLCHAIN,$(RUST_ARCH_DEPENDS))
+endif
 
 RUST_PKG:=smartdns
 
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
+include $(RUST_MK_DIR)/rust-package.mk
 
 define Package/smartdns-rs
     SECTION:=net
@@ -36,7 +44,7 @@ define Package/smartdns-rs
     SUBMENU:=Web Servers/Proxies
     TITLE:=smartdns-rust server
     URL:=https://github.com/mokeyish/smartdns-rs.git
-    DEPENDS:=$$(RUST_ARCH_DEPENDS)
+    DEPENDS:=$$($(RUST_MK_DEPENDS))
 endef
 
 define Package/smartdns-rs/description

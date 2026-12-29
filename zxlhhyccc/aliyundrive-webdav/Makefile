@@ -22,20 +22,28 @@ PKG_CONFIG_DEPENDS:= \
 PKG_LICENSE:=MIT
 PKG_MAINTAINER:=messense <messense@icloud.com>
 
-PKG_BUILD_DEPENDS:=rust/host
 PKG_BUILD_PARALLEL:=1
+
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  RUST_MK_DIR:=$(INCLUDE_DIR)
+  RUST_MK_DEPENDS=RUST_PKG_DEPENDS
+else
+  RUST_MK_DIR:=$(TOPDIR)/feeds/packages/lang/rust
+  PKG_BUILD_DEPENDS+=rust/host
+  RUST_MK_DEPENDS:=$(filter-out @!USE_RUST_TOOLCHAIN,$(RUST_ARCH_DEPENDS))
+endif
 
 RUST_PKG_FEATURES:=rustls-tls atomic64 native-tls native-tls-vendored
 
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
+include $(RUST_MK_DIR)/rust-package.mk
 
 define Package/aliyundrive-webdav
   SECTION:=multimedia
   CATEGORY:=Multimedia
   TITLE:=WebDAV server for AliyunDrive
   URL:=https://github.com/messense/aliyundrive-webdav
-  DEPENDS:=$$(RUST_ARCH_DEPENDS)
+  DEPENDS:=$$($(RUST_MK_DEPENDS))
 endef
 
 define Package/aliyundrive-webdav/description

@@ -22,11 +22,19 @@ PKG_MAINTAINER:=Tianling Shen <cnsztl@immortalwrt.org>
 PKG_LICENSE:=GPL-3.0-only
 PKG_LICENSE_FILES:=LICENSE
 
-PKG_BUILD_DEPENDS:=rust/host
 PKG_BUILD_PARALLEL:=1
 
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  RUST_MK_DIR:=$(INCLUDE_DIR)
+  RUST_MK_DEPENDS=RUST_PKG_DEPENDS
+else
+  RUST_MK_DIR:=$(TOPDIR)/feeds/packages/lang/rust
+  PKG_BUILD_DEPENDS+=rust/host
+  RUST_MK_DEPENDS:=$(filter-out @!USE_RUST_TOOLCHAIN,$(RUST_ARCH_DEPENDS))
+endif
+
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
+include $(RUST_MK_DIR)/rust-package.mk
 
 define Package/tuic/Default
   define Package/tuic-$(1)
@@ -35,7 +43,7 @@ define Package/tuic/Default
     SUBMENU:=Web Servers/Proxies
     TITLE:=TUIC proxy protocol $(1)
     URL:=https://github.com/EAimTY/tuic
-    DEPENDS:=@(aarch64||arm||x86_64||i686||riscv64||loongarch64)
+    DEPENDS:=$$($(RUST_MK_DEPENDS)) @(aarch64||arm||x86_64||i686||riscv64||loongarch64)
   endef
 
   define Package/tuic-client/description
@@ -86,6 +94,10 @@ endef
 
 CARGO_ARGS += $(call Select/Features)
 RUSTFLAGS += -C panic=abort
+
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  CARGO_PKG_ARGS:=
+endif
 
 define Build/Compile
 	( \

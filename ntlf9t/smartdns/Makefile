@@ -31,8 +31,23 @@ PKG_BUILD_PARALLEL:=1
 RUST_PKG_FEATURES:=build-release
 RUST_PKG_LOCKED:=0
 
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  RUST_MK_DIR:=$(INCLUDE_DIR)
+  RUST_MK_DEPENDS=RUST_PKG_DEPENDS
+else
+  RUST_MK_DIR:=$(TOPDIR)/feeds/packages/lang/rust
+  PKG_BUILD_DEPENDS+=rust/host
+  RUST_MK_DEPENDS:=$(filter-out @!USE_RUST_TOOLCHAIN,$(RUST_ARCH_DEPENDS))
+endif
+
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  include $(INCLUDE_DIR)/rust-values.mk
+  ifeq ($(CONFIG_PACKAGE_smartdns-ui),y)
+      RUST_PREFER_DYNAMIC:=0
+  endif
+endif
+include $(RUST_MK_DIR)/rust-package.mk
 
 MAKE_PATH:=src
 MAKE_VARS+= VER=$(PKG_VERSION)
@@ -60,7 +75,7 @@ endef
 define Package/smartdns-ui
   $(call Package/smartdns/Default)
   TITLE+= smartdns dashboard
-  DEPENDS:=+smartdns $(RUST_ARCH_DEPENDS) @!(TARGET_x86_geode||TARGET_x86_legacy)
+  DEPENDS:=+smartdns $$($(RUST_MK_DEPENDS)) @!(TARGET_x86_geode||TARGET_x86_legacy)
 endef
 
 define Package/smartdns-ui/description
@@ -107,22 +122,19 @@ define Build/Compile
 
 ifneq ($(CONFIG_PACKAGE_smartdns-ui),)
 	( \
-		pushd $(PKG_BUILD_DIR) ; \
-		pushd smartdns-webui ; \
-		npm install ; \
-		npm run build ; \
-		popd ; \
-		pushd plugin/smartdns-ui ; \
+		cd "$(PKG_BUILD_DIR)" && \
+		cd smartdns-webui && \
+		npm install && \
+		npm run build && \
+		cd ../plugin/smartdns-ui && \
 		$(CARGO_PKG_CONFIG_VARS) \
 		MAKEFLAGS="$(PKG_JOBS)" \
 		TARGET_CFLAGS="$(filter-out -O%,$(TARGET_CFLAGS)) $(RUSTC_CFLAGS)" \
 		BINDGEN_EXTRA_CLANG_ARGS="--sysroot=$(TOOLCHAIN_ROOT_DIR)" \
 		cargo build -v --profile $(CARGO_PKG_PROFILE) \
-		$(if $(strip $(RUST_PKG_FEATURES)),--features "$(strip $(RUST_PKG_FEATURES))") \
-		$(if $(filter --jobserver%,$(PKG_JOBS)),,-j1) \
-		$(CARGO_PKG_ARGS) ; \
-		popd ; \
-		popd ; \
+			$(if $(strip $(RUST_PKG_FEATURES)),--features "$(strip $(RUST_PKG_FEATURES))") \
+			$(if $(filter --jobserver%,$(PKG_JOBS)),,-j1) \
+			$(CARGO_PKG_ARGS) \
 	)
 endif
 endef

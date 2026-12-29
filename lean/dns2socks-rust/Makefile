@@ -28,13 +28,19 @@ PKG_LICENSE_FILES:=LICENSE
 
 PKG_BUILD_PARALLEL:=1
 
-PKG_BUILD_DEPENDS:=rust/host
-PKG_BUILD_PARALLEL:=1
-
 #RUST_PKG:=dns2socks
 
+ifneq ($(wildcard $(INCLUDE_DIR)/rust-package.mk),)
+  RUST_MK_DIR:=$(INCLUDE_DIR)
+  RUST_MK_DEPENDS=RUST_PKG_DEPENDS
+else
+  RUST_MK_DIR:=$(TOPDIR)/feeds/packages/lang/rust
+  PKG_BUILD_DEPENDS+=rust/host
+  RUST_MK_DEPENDS:=$(filter-out @!USE_RUST_TOOLCHAIN,$(RUST_ARCH_DEPENDS))
+endif
+
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
+include $(RUST_MK_DIR)/rust-package.mk
 
 define Package/dns2socks-rust
     SECTION:=net
@@ -42,7 +48,7 @@ define Package/dns2socks-rust
     SUBMENU:=IP Addresses and Names
     TITLE:=DNS forwards to SOCKS5 server
     URL:=https://github.com/tun2proxy/dns2socks.git
-    DEPENDS:=$$(RUST_ARCH_DEPENDS)
+    DEPENDS:=$$($(RUST_MK_DEPENDS))
 endef
 
 define Package/dns2socks-rust/description
